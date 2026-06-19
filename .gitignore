@@ -1,0 +1,15 @@
+node_modules/
+target/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
+.env
+*.pem
+*.key
+*credential*
+# large generated/binary media (keep source MIDI + small audio)
+*.sf2
+*.wav
