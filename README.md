@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshot.png" alt="michi" width="760">
+<img src="michi.gif" alt="michi — un gato pixel-art que vive en la franja inferior de tu terminal" width="740">
 
 # 🐈 michi
 
@@ -57,15 +57,10 @@ cargo install --path .
 Herramientas de desarrollo (Python, opcionales):
 
 ```bash
+python3 tools/showcase.py            # genera michi.gif (la animación del README)
 python3 tools/preview.py             # renderiza el sheet de sprites a PNG
 python3 tools/replay.py <typescript> # mini-emulador ANSI para sesiones 'script'
 ```
-
-## 📸 Captura
-
-<div align="center">
-<img src="screenshot.png" alt="Captura de michi en la franja inferior de la terminal" width="760">
-</div>
 
 ## 🛠️ Bajo el capó
 
